@@ -1,0 +1,25 @@
+{
+  "name": "Ole Robert Holter AS",
+  "short_name": "Ole Robert",
+  "description": "Ole Robert Holter AS tar på seg grunnarbeid på Hvasser og i nærområdet. Ta kontakt og fortell hva du planlegger på tomta di.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f4e5f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
